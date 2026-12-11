@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#777777">
+<meta name="description" content="Media pembelajaran tentang pemanfaatan Teori Bahasa Formal dan Automata dalam ilmu komputer oleh Muhammad Nashwan Indrabayu, Kelas C.">
+<title>Pemanfaatan Teori Bahasa Formal & Automata | Muhammad Nashwan Indrabayu</title>
+<style>
+:root{--bg:#777;--panel:#858585;--panel2:#929292;--ink:#111;--muted:#292929;--line:rgba(0,0,0,.22);--white:#f3f3f3;--accent:#252525;--soft:#dedede;--shadow:0 14px 38px rgba(0,0,0,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}a{color:inherit}button,input{font:inherit}.wrap{width:min(1120px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:10;background:rgba(119,119,119,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:800;letter-spacing:.04em;font-size:1.05rem}.navlinks{display:flex;gap:18px;flex-wrap:wrap;font:600 .88rem Arial,sans-serif}.navlinks a{text-decoration:none;opacity:.82}.navlinks a:hover{text-decoration:underline;opacity:1}.hero{padding:76px 0 52px;text-align:center}.eyebrow{display:inline-block;padding:6px 13px;border:1px solid var(--line);border-radius:99px;font:700 .78rem Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.13)}h1{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.12;max-width:930px;margin:25px auto 18px}.subtitle{font:1.1rem/1.7 Arial,sans-serif;color:#202020;max-width:760px;margin:0 auto}.identity{margin:27px auto 0;display:inline-flex;flex-direction:column;gap:3px;padding:14px 26px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.14);font-size:1.05rem}.identity strong{font-size:1.2rem}.identity span{font:700 .85rem Arial,sans-serif;letter-spacing:.12em}.hero-actions{display:flex;justify-content:center;gap:12px;margin-top:28px;flex-wrap:wrap}.btn{border:1px solid #222;background:#222;color:#f6f6f6;border-radius:10px;padding:11px 17px;text-decoration:none;font:700 .92rem Arial,sans-serif;cursor:pointer}.btn.secondary{background:transparent;color:#111}.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}section{padding:28px 0 36px;scroll-margin-top:80px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.section-head h2{font-size:clamp(1.6rem,3vw,2.25rem);line-height:1.2;margin:0}.section-head p{font: .9rem Arial,sans-serif;color:#222;margin:0;max-width:420px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}.card h3{margin:0 0 9px;font-size:1.28rem}.card p{margin:7px 0}.tag{display:inline-block;font:700 .72rem Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;background:#252525;color:#f4f4f4;border-radius:5px;padding:4px 8px;margin-bottom:10px}.muted{color:#292929}.formula,.code{background:#262626;color:#f3f3f3;border-radius:10px;padding:14px 16px;font: .95rem/1.65 'Courier New',monospace;overflow-x:auto;margin:12px 0;white-space:pre-wrap}.steps{counter-reset:step;display:grid;gap:10px}.step{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#222;color:#fff;font:700 .9rem Arial,sans-serif}.application{display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:start}.app-icon{width:64px;height:64px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.2);display:grid;place-items:center;font:700 1.8rem Arial,sans-serif}.application h3{margin:0 0 5px}.application p{margin:4px 0}.pillrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.pill{background:rgba(255,255,255,.24);border:1px solid var(--line);padding:4px 9px;border-radius:99px;font:700 .75rem Arial,sans-serif}.demo{background:#858585;border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:16px}.demo h3{margin:0 0 8px}.demo p{margin:5px 0 12px}.control-row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.field{flex:1;min-width:180px;border:1px solid #555;border-radius:8px;background:#e7e7e7;padding:10px 12px;color:#111}.result{margin-top:12px;border-radius:10px;padding:12px 14px;background:#262626;color:#f3f3f3;font: .93rem/1.55 Arial,sans-serif;min-height:46px}.state-machine{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:15px 0}.state{border:2px solid #222;border-radius:50%;width:82px;height:82px;display:grid;place-items:center;text-align:center;font:700 .83rem Arial,sans-serif;background:#a6a6a6}.state.active{background:#222;color:#fff;box-shadow:0 0 0 5px rgba(0,0,0,.12)}.arrow{font:700 1.4rem Arial,sans-serif}.small{font:.84rem Arial,sans-serif}.quiz-item{border-top:1px solid var(--line);padding:14px 0}.quiz-item:first-child{border-top:0}.quiz-item label{display:block;margin:7px 0;font: .92rem Arial,sans-serif}.quiz-item input{margin-right:7px}.footer{border-top:1px solid var(--line);padding:25px 0 38px;text-align:center;color:#242424;font:.86rem Arial,sans-serif}.note{border-left:4px solid #222;padding:10px 14px;background:rgba(255,255,255,.16);margin:14px 0;border-radius:0 8px 8px 0}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;background:rgba(255,255,255,.12);font:.91rem Arial,sans-serif}th,td{border:1px solid var(--line);padding:10px;text-align:left}th{background:rgba(0,0,0,.12)}
+@media(max-width:760px){.nav{align-items:flex-start;padding:12px 0;flex-direction:column}.navlinks{gap:12px}.hero{padding:52px 0 35px}.grid,.two-col{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:7px}.application{grid-template-columns:54px 1fr}.app-icon{width:50px;height:50px;font-size:1.4rem}.card,.demo{padding:17px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav"><div class="brand">FORMAL LANGUAGE & AUTOMATA</div><nav class="navlinks"><a href="#what">What</a><a href="#why">Why</a><a href="#how">How</a><a href="#applications">Applications</a><a href="#demo">Demo</a><a href="#quiz">Quiz</a></nav></div></header>
+<main>
+<div class="wrap hero">
+  <span class="eyebrow">Media Pembelajaran · Kelas C</span>
+  <h1>Pemanfaatan Pengetahuan<br>Teori Bahasa Formal & Automata</h1>
+  <p class="subtitle">Bagaimana aturan bahasa dan model automata digunakan untuk membantu komputer memahami pola, memproses instruksi, dan mengatur sistem.</p>
+  <div class="identity"><strong>Muhammad Nashwan Indrabayu</strong><span>D121251072 · KELAS C</span></div>
+  <div class="hero-actions"><a class="btn" href="#what">Mulai Belajar ↓</a><a class="btn secondary" href="#demo">Lihat Demonstrasi</a></div>
+</div>
+
+<section id="what"><div class="wrap"><div class="section-head"><h2>01. What — Apa itu?</h2><p>Memahami dua ide dasarnya sebelum melihat contoh penerapan.</p></div>
+  <div class="grid">
+    <article class="card"><span class="tag">Teori Bahasa Formal</span><h3>Formal Language</h3><p>Bahasa formal adalah kumpulan rangkaian simbol yang dibentuk dan diatur oleh aturan tertentu. Aturan ini membuat pola yang diterima komputer menjadi jelas dan konsisten.</p><div class="formula">Contoh alfabet: Σ = {a, b}
+Contoh string: aabb
+Contoh pola: aⁿbⁿ, dengan n ≥ 1</div><p class="muted">Bahasa formal membantu mendefinisikan input atau pola mana yang dianggap valid.</p></article>
+    <article class="card"><span class="tag">Model Komputasi</span><h3>Automata</h3><p>Automata adalah model mesin abstrak yang membaca simbol dan berpindah antar-state berdasarkan aturan transisi.</p><div class="formula">Input → State → Transisi → Hasil
+
+Hasil: diterima atau ditolak</div><p class="muted">Automata menggambarkan bagaimana komputer memeriksa suatu pola secara sistematis.</p></article>
+  </div>
+  <div class="note"><strong>Hubungan keduanya:</strong> bahasa formal menjelaskan pola atau aturan yang ingin dikenali, sedangkan automata menjelaskan model mesin yang memproses dan mengenali pola tersebut.</div>
+</div></section>
+
+<section id="why"><div class="wrap"><div class="section-head"><h2>02. Why — Mengapa penting?</h2><p>Komputer membutuhkan aturan yang jelas untuk memproses masukan.</p></div>
+<div class="grid">
+ <article class="card"><h3>01 · Mengurangi ambiguitas</h3><p>Aturan formal membantu menentukan susunan simbol yang benar, sehingga komputer tidak hanya menebak maksud suatu masukan.</p></article>
+ <article class="card"><h3>02 · Memeriksa pola</h3><p>Automata dapat digunakan untuk memeriksa apakah teks atau data mengikuti pola tertentu, misalnya format identifier atau token program.</p></article>
+ <article class="card"><h3>03 · Membantu perancangan sistem</h3><p>State dan transisi membantu pengembang merancang alur sistem, seperti proses login, lampu lalu lintas, dan protokol komunikasi.</p></article>
+ <article class="card"><h3>04 · Dasar teknologi komputasi</h3><p>Konsep bahasa dan automata menjadi dasar pada compiler, pemrosesan teks, validasi input, dan analisis sistem.</p></article>
+</div></div></section>
+
+<section id="how"><div class="wrap"><div class="section-head"><h2>03. How — Bagaimana cara kerjanya?</h2><p>Contoh sederhana proses mengenali pola dan memproses program.</p></div>
+<div class="card"><h3>Alur umum automata</h3><div class="steps">
+ <div class="step"><div><strong>Masukan (input)</strong><br><span class="muted">Pengguna atau program memberikan rangkaian simbol.</span></div></div>
+ <div class="step"><div><strong>Membaca simbol</strong><br><span class="muted">Mesin membaca simbol sesuai urutan.</span></div></div>
+ <div class="step"><div><strong>Mengikuti aturan transisi</strong><br><span class="muted">State berubah sesuai simbol yang dibaca dan aturan yang tersedia.</span></div></div>
+ <div class="step"><div><strong>Menentukan hasil</strong><br><span class="muted">Setelah input diproses, mesin menentukan apakah pola diterima atau ditolak.</span></div></div>
+</div></div>
+<div class="two-col" style="margin-top:16px">
+ <article class="card"><span class="tag">Contoh bahasa</span><h3>Pola aⁿbⁿ</h3><p>Bahasa ini berisi jumlah huruf <b>a</b> yang sama dengan jumlah huruf <b>b</b>, dan semua a harus muncul sebelum b.</p><div class="formula">L = { aⁿbⁿ | n ≥ 1 }
+Diterima: ab, aabb, aaabbb
+Ditolak: aab, abb, abab</div><p class="muted">Pola ini merupakan contoh bahasa Context-Free yang dapat dikenali oleh Pushdown Automaton (PDA).</p></article>
+ <article class="card"><span class="tag">Contoh token program</span><h3>Mengenali bagian kode</h3><p>Dalam compiler, teks program dipecah menjadi token seperti identifier, operator, angka, dan tanda baca.</p><div class="formula">total = nilai + 25;
+
+IDENTIFIER: total
+OPERATOR:   =
+IDENTIFIER: nilai
+OPERATOR:   +
+NUMBER:     25
+SYMBOL:     ;</div></article>
+</div></div></section>
+
+<section id="applications"><div class="wrap"><div class="section-head"><h2>04. Examples — Penerapan dalam kehidupan nyata</h2><p>Beberapa penggunaan konsep teori bahasa formal dan automata di bidang komputer.</p></div>
+<div class="grid">
+ <article class="card application"><div class="app-icon">⌘</div><div><span class="tag">Compiler</span><h3>Compiler dan Interpreter</h3><p>Compiler memakai aturan bahasa untuk memproses kode program. <b>Lexical analysis</b> mengelompokkan karakter menjadi token, sedangkan <b>syntax analysis</b> memeriksa susunan token berdasarkan grammar.</p><div class="pillrow"><span class="pill">Regular Expression</span><span class="pill">Finite Automaton</span><span class="pill">Context-Free Grammar</span></div></div></article>
+ <article class="card application"><div class="app-icon">⌕</div><div><span class="tag">Text Processing</span><h3>Pencarian dan Validasi Teks</h3><p>Regular expression dan finite automata dapat membantu mencari pola teks, memeriksa format, serta memvalidasi masukan seperti kode produk atau identifier.</p><div class="pillrow"><span class="pill">Pattern Matching</span><span class="pill">Regex</span><span class="pill">DFA / NFA</span></div></div></article>
+ <article class="card application"><div class="app-icon">⇄</div><div><span class="tag">Communication</span><h3>Protokol Komunikasi</h3><p>Protokol dapat dimodelkan sebagai state dan transisi. Model ini membantu menjelaskan urutan proses, misalnya mulai terhubung, menunggu respons, menerima data, lalu selesai.</p><div class="pillrow"><span class="pill">Finite State Machine</span><span class="pill">State Transition</span></div></div></article>
+ <article class="card application"><div class="app-icon">⚙</div><div><span class="tag">Digital Systems</span><h3>Sistem Digital dan Kontrol</h3><p>Finite State Machine digunakan untuk merancang pengendali yang memiliki beberapa kondisi, seperti lampu lalu lintas, mesin penjual otomatis, dan kontrol perangkat.</p><div class="pillrow"><span class="pill">FSM</span><span class="pill">State</span><span class="pill">Transition</span></div></div></article>
+</div>
+<div class="note"><strong>Inti pemanfaatannya:</strong> teori bahasa formal memberi aturan untuk mengenali susunan simbol, sementara automata menyediakan model proses untuk menjalankan aturan tersebut.</div>
+</div></section>
+
+<section id="demo"><div class="wrap"><div class="section-head"><h2>05. Demonstrasi interaktif</h2><p>Coba dua contoh sederhana yang menunjukkan konsep automata dalam aplikasi.</p></div>
+<div class="demo"><h3>A. Validasi identifier sederhana</h3><p>Contoh aturan: identifier harus diawali huruf atau garis bawah, lalu boleh diikuti huruf, angka, atau garis bawah.</p><div class="formula">Pola: ^[A-Za-z_][A-Za-z0-9_]*$</div><div class="control-row"><input class="field" id="identifierInput" value="nilai_1" aria-label="Masukkan identifier"><button class="btn" onclick="checkIdentifier()">Periksa</button></div><div id="identifierResult" class="result" aria-live="polite">Contoh “nilai_1” valid menurut pola sederhana ini.</div></div>
+<div class="demo"><h3>B. Simulasi state lampu lalu lintas</h3><p>Finite State Machine dapat mewakili perubahan kondisi lampu berdasarkan urutan transisi.</p><div class="state-machine"><div id="redState" class="state active">MERAH</div><span class="arrow">→</span><div id="greenState" class="state">HIJAU</div><span class="arrow">→</span><div id="yellowState" class="state">KUNING</div></div><div class="control-row"><button class="btn" onclick="nextLight()">Transisi berikutnya</button><button class="btn secondary" onclick="resetLight()">Ulangi</button><span class="small" id="lightStatus">State aktif: MERAH</span></div><div class="result" id="lightExplanation">Pada contoh sederhana ini, state berubah berurutan: MERAH → HIJAU → KUNING → MERAH.</div></div>
+</div></section>
+
+<section id="quiz"><div class="wrap"><div class="section-head"><h2>06. Uji pemahaman</h2><p>Periksa pemahamanmu tentang konsep dan penerapannya.</p></div>
+<div class="card" id="quizBox">
+ <div class="quiz-item"><strong>1. Apa fungsi utama teori bahasa formal?</strong><label><input type="radio" name="q1" value="a"> Membuat tampilan komputer lebih menarik</label><label><input type="radio" name="q1" value="b"> Mendefinisikan aturan dan pola susunan simbol</label><label><input type="radio" name="q1" value="c"> Mempercepat koneksi internet</label></div>
+ <div class="quiz-item"><strong>2. Model yang umum digunakan untuk mengenali Regular Language adalah...</strong><label><input type="radio" name="q2" value="a"> Finite Automaton</label><label><input type="radio" name="q2" value="b"> Pushdown Automaton</label><label><input type="radio" name="q2" value="c"> Turing Machine saja</label></div>
+ <div class="quiz-item"><strong>3. Dalam compiler, lexical analysis bertugas untuk...</strong><label><input type="radio" name="q3" value="a"> Mengubah monitor menjadi layar sentuh</label><label><input type="radio" name="q3" value="b"> Mengelompokkan karakter menjadi token</label><label><input type="radio" name="q3" value="c"> Menghapus seluruh kode program</label></div>
+ <div class="quiz-item"><strong>4. Contoh penerapan Finite State Machine adalah...</strong><label><input type="radio" name="q4" value="a"> Pengendali lampu lalu lintas</label><label><input type="radio" name="q4" value="b"> Mengganti warna wallpaper saja</label><label><input type="radio" name="q4" value="c"> Menambah kapasitas RAM</label></div>
+ <button class="btn" onclick="gradeQuiz()">Periksa jawaban</button><div id="quizResult" class="result" aria-live="polite">Pilih jawaban untuk semua pertanyaan, lalu periksa hasilnya.</div>
+</div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><strong>Muhammad Nashwan Indrabayu</strong> · D121251072 · Kelas C<br>Media pembelajaran Teori Bahasa Formal & Automata</div></footer>
+<script>
+function checkIdentifier(){const v=document.getElementById('identifierInput').value;const ok=/^[A-Za-z_][A-Za-z0-9_]*$/.test(v);const el=document.getElementById('identifierResult');el.textContent=ok?`“${v}” VALID. Pola identifier terpenuhi.`:`“${v}” TIDAK VALID. Awali dengan huruf atau _, lalu gunakan hanya huruf, angka, atau _.`;}
+let light=0;const lights=['MERAH','HIJAU','KUNING'];function paintLight(){lights.forEach((x,i)=>document.getElementById(x.toLowerCase()+'State').classList.toggle('active',i===light));document.getElementById('lightStatus').textContent='State aktif: '+lights[light];document.getElementById('lightExplanation').textContent='Transisi: '+lights[light]+' → '+lights[(light+1)%3]+'. Mesin berpindah ke state berikutnya sesuai urutan yang ditentukan.';}function nextLight(){light=(light+1)%3;paintLight();}function resetLight(){light=0;paintLight();}
+function gradeQuiz(){const answers={q1:'b',q2:'a',q3:'b',q4:'a'};let score=0,missing=0;for(const [q,a] of Object.entries(answers)){const selected=document.querySelector(`input[name="${q}"]:checked`);if(!selected)missing++;else if(selected.value===a)score++;}const out=document.getElementById('quizResult');if(missing){out.textContent=`Masih ada ${missing} pertanyaan yang belum dijawab.`;return;}out.textContent=`Skor kamu: ${score}/4. ${score===4?'Bagus, semua jawaban benar!': 'Pelajari kembali bagian yang belum tepat, lalu coba lagi.'}`;}
+</script>
+</body>
+</html>
